@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**mario-barrios-web/mario-barrios-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**mario-barrios-web/mario-barrios-web.github.io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
